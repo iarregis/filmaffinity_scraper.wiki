@@ -30,7 +30,9 @@ Como puede observarse se ha evitado el empleo de acentos y carácteres propios d
 
 # Proceso de Extracción de datos
 
-El proceso de adquisición de datos de la página web de Filmaffinity ha sido divido a grandes rasgos en dos fases. En una primera fase se han obtenido las diferentes URLs del número de peliculas del que se quiere obtener información, para en un segundo paso obtener la información desea de cada url. A continuación se procederá a explicar con detalle las diferentes fases del proyecto, incluida una fase 0 en la cual se determina la cantidad de películas o series sobre las que obtener información.
+El proceso de adquisición de datos de la página web de Filmaffinity ha sido dividido a grandes rasgos en dos fases. En una primera fase se han obtenido las diferentes URLs del número de peliculas del que se quiere obtener información, para en un segundo paso obtener la información desea de cada url. 
+
+A continuación se procederá a explicar con detalle las diferentes fases del proyecto, incluida una fase 0 en la cual se determina la cantidad de películas o series sobre las que obtener información.
 
 ## Fase 0
 
