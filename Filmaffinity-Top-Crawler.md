@@ -50,3 +50,8 @@ A través de la siguiente se pretende agradecer a los responsables y personas qu
 
 # Licencia
 
+Released Under CC BY-NC-SA 4.0 License
+
+https://creativecommons.org/licenses/by-nc-sa/3.0/es/
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es
