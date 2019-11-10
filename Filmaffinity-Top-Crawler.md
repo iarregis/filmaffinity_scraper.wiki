@@ -6,13 +6,22 @@ Filmaffinity es una conocida página web en el mundo hispanohablante que reune i
 
 Más allá de una primera funcionalidad como es el hecho de disponer de un archivo con un número determinado de películas con la que poder descubrir diferentes productos audiovisuales introduciendo filtros, también es interesante poder analizar diferentes tendencias en el cine a partir de su evolución a través del tiempo, como puede ser la variación en duración y genero en función del año de producción, u otros fenómenos como la vinculación de diferentes productoras a determinado tipo de cine, directores y demás elenco, así como el origen nacional de las diferentes peliculas y la importancia de cada país en cuanto a aportación al cine de calidad.
 
+# Dataset
+
+El dataset que se obtiene fruto del proceso de web scraping se guarda en la carpeta _filmaffinity/Output Scraper Csv_ con el siguiente formato **{número de peliculas/series scrapeadas}_TopFilmaffinity_{fecha}-{hora}.csv**. De esta manera se pretende identificar el número de productos audiovisuales de los que dispone información cada fichero, así como la fecha y hora en la que se ha realizado el scrapeo. Esto se debe al hecho de que el programa desarrollado permite determinar el número de películas cuya información obtener, de manera que se puede disponer de diferentes ficheros csv con distinto número de películas/series.
+
+Por otro lado, cada instancia del 
+
+
+
+
 # Proceso de Extracción de datos
 
 ## Extracción de Links
 
 ## Extracción Atributos de Películas/Series
 
-# Dataset
+
 
 # Agradecimientos
 
