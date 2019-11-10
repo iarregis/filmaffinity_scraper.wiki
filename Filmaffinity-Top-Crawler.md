@@ -11,10 +11,22 @@ Más allá de una primera funcionalidad como es el hecho de disponer de un archi
 El dataset que se obtiene fruto del proceso de web scraping se guarda en la carpeta _filmaffinity/Output Scraper Csv_ con el siguiente formato **{número de peliculas/series scrapeadas}_TopFilmaffinity_{fecha}-{hora}.csv**. De esta manera se pretende identificar el número de productos audiovisuales de los que dispone información cada fichero, así como la fecha y hora en la que se ha realizado el scrapeo. Esto se debe al hecho de que el programa desarrollado permite determinar el número de películas cuya información obtener, de manera que se puede disponer de diferentes ficheros csv con distinto número de películas/series.
 
 Por otro lado, cada instancia del dataset se caracteriza por los siguientes atributos:
- 1. 
 
+ - **titulo**: título del producto audiovisual.
+ - **genero**: género del producto audiovisual
+ - **anyo**: año de publicación del producto audiovisual.
+ - **duracion**: duración de la película o de cada capitulo de serie en minutos.
+ - **pais**: país de realización del producto audivisual.
+ - **direccion**: director del producto audiovisual.
+ - **guion**: responsables de la elaboración del guión del producto audiovisual. 
+ - **musica**
+ - **fotografia**
+ - **reparto**
+ - **productor**
+ - **puntuacion**
+ - **numVal**:
 
-
+Como puede observarse se ha evitado el empleo de acentos y carácteres propios del lenguaje castellano como la letra ñ para evitar errores en la codificación de nombres de los atributos.
 
 # Proceso de Extracción de datos
 
@@ -26,6 +38,6 @@ Por otro lado, cada instancia del dataset se caracteriza por los siguientes atri
 
 # Agradecimientos
 
-# Inspiración
+A t
 
 # Licencia
