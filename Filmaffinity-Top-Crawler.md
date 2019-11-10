@@ -12,19 +12,19 @@ El dataset que se obtiene fruto del proceso de web scraping se guarda en la carp
 
 Por otro lado, cada instancia del dataset se caracteriza por los siguientes atributos:
 
- - **titulo**: título del producto audiovisual.
- - **genero**: género del producto audiovisual
- - **anyo**: año de publicación del producto audiovisual.
- - **duracion**: duración de la película o de cada capitulo de serie en minutos.
- - **pais**: país de realización del producto audivisual.
- - **direccion**: director del producto audiovisual.
- - **guion**: responsable(s) de la elaboración del guión del producto audiovisual. 
- - **musica**: responsable(s) de la composición de la banda sonora del producto audiovisual. 
- - **fotografia**: responsable(s) del apartado fotográfico del producto audiovisual. 
- - **reparto**: actores y actrices que participan en el produto audivisual.
- - **productor**: compañía(s) responsable de la producción del producto audiovisual.
- - **puntuacion**: nota media del conjunto de valoraciones realizadas por los usuarios.
- - **numVal**: número de valoraciones que dispone cada producto audivisual presente en la clasificación.
+ - **titulo** _(string)_: título del producto audiovisual.
+ - **genero** _(string)_: género del producto audiovisual
+ - **anyo** _(integer)_: año de publicación del producto audiovisual.
+ - **duracion** _(string)_: duración de la película o de cada capitulo de serie en minutos.
+ - **pais** _(string)_: país de realización del producto audivisual.
+ - **direccion** _(string)_: director del producto audiovisual.
+ - **guion** _(string)_: responsable(s) de la elaboración del guión del producto audiovisual. 
+ - **musica** _(string)_: responsable(s) de la composición de la banda sonora del producto audiovisual. 
+ - **fotografia** _(string)_: responsable(s) del apartado fotográfico del producto audiovisual. 
+ - **reparto** _(string)_: actores y actrices que participan en el produto audivisual.
+ - **productor** _(string)_: compañía(s) responsable de la producción del producto audiovisual.
+ - **puntuacion** _(integer)_: nota media del conjunto de valoraciones realizadas por los usuarios.
+ - **numVal** _(integer)_: número de valoraciones que dispone cada producto audivisual presente en la clasificación.
 
 Como puede observarse se ha evitado el empleo de acentos y carácteres propios del lenguaje castellano como la letra ñ para evitar errores en la codificación de nombres de los atributos.
 
@@ -37,6 +37,10 @@ El proceso de adquisición de datos de la página web de Filmaffinity ha sido di
 ## Extracción de Links
 
 ## Extracción Atributos de Películas/Series
+
+# Trabajo futuro
+
+En cuanto a mejoras potenciales a incorporar al scraper desarrollado, éstas pasarían por incorporar a la étapa de extracción de atributos tanto la **rotación de proxies**, como la **rotación de user-agent**, de cara a evitar el bloqueo de la extracción de información. Dada las características de las información se ha pensado en realizar cambios tanto de proxies como de user-agent cada 500 peticiones, de manera que no sean necesarias grandes cantidades de user-agent y proxies alternativos. Por último, cabe destacar que aunque en un primer momento se había considerado la incorporación de estas funcionalidades al código, dado que el número de instancias extraidas ha sido de 4500, no ha sido necesaria su incorporación. Sin embargo, en caso de realizar extracciones de mayor tamaño si que será necesario incluir ambas funcionalidades con tal de reducir la posibilidad de bloqueo.
 
 # Agradecimientos
 
