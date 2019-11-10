@@ -18,26 +18,29 @@ Por otro lado, cada instancia del dataset se caracteriza por los siguientes atri
  - **duracion**: duración de la película o de cada capitulo de serie en minutos.
  - **pais**: país de realización del producto audivisual.
  - **direccion**: director del producto audiovisual.
- - **guion**: responsables de la elaboración del guión del producto audiovisual. 
- - **musica**
- - **fotografia**
- - **reparto**
- - **productor**
- - **puntuacion**
- - **numVal**:
+ - **guion**: responsable(s) de la elaboración del guión del producto audiovisual. 
+ - **musica**: responsable(s) de la composición de la banda sonora del producto audiovisual. 
+ - **fotografia**: responsable(s) del apartado fotográfico del producto audiovisual. 
+ - **reparto**: actores y actrices que participan en el produto audivisual.
+ - **productor**: compañía(s) responsable de la producción del producto audiovisual.
+ - **puntuacion**: nota media del conjunto de valoraciones realizadas por los usuarios.
+ - **numVal**: número de valoraciones que dispone cada producto audivisual presente en la clasificación.
 
 Como puede observarse se ha evitado el empleo de acentos y carácteres propios del lenguaje castellano como la letra ñ para evitar errores en la codificación de nombres de los atributos.
 
 # Proceso de Extracción de datos
 
+El proceso de adquisición de datos de la página web de Filmaffinity ha sido divido a grandes rasgos en dos fases. En una primera fase se han obtenido las diferentes URLs del número de peliculas del que se quiere obtener información, para en un segundo paso obtener la información desea de cada url. A continuación se procederá a explicar con detalle las diferentes fases del proyecto, incluida una fase 0 en la cual se determina la cantidad de películas o series sobre las que obtener información.
+
+## Fase 0
+
 ## Extracción de Links
 
 ## Extracción Atributos de Películas/Series
 
-
-
 # Agradecimientos
 
-A t
+A través de la siguiente se pretende agradecer a los responsables y personas que hay detrás de la existencia de un proyecto como Filmaffinity, dado el servicio que dan a todos los enamorados del séptimo arte y de las series en nuestro eterno proceso de descubrimiento de joyas audiovisuales que disfrutar, así como por ser la plataforma que he empleado para la puesta en práctica y desarrollo de un proyecto de web scraping.
 
 # Licencia
+
