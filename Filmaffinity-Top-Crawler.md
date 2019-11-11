@@ -36,9 +36,19 @@ A continuación se procederá a explicar con detalle las diferentes fases del pr
 
 ## Fase 0
 
+En esta primera fase partimos del archivo **crearListaURLFa.py** la cual nos servirá para extraer las URL de todos los elementos a extraer. En primer lugar, el programa nos pedirá la i**ntroducción del número de películas/series a extraer**, devolviendonos el mensaje de valor no válida en caso de no introducir un número positivo. A continuación el programa procede a calcular el número de veces que será necesario realizar cargas de películas.
+
 ## Extracción de Links
 
+El archivo **crearListaURLFa.py** nos permite extraer las URL de los elementos cuya información deseamos obtener. Este proceso, sin embargo, reviste cierta complejidad adicional a la mera extracción de información. El ranking Top Fa se caracteriza por ser una página web dinámica que emplea eventos para la carga de 30 películas/series a traves de llamadas a funciones jquery. En un primer momento la página nos muestra 30 elementos, que aumentarán en base a las sucesivos accionamientos que hagamos del boton que ejecuta la llamada jquery. Asimismo, la extracción de URL no solo requerirá accionar un determinado número de veces el boton de carga de elementos, sino que además será necesario manejar un pop-up relacionado con las cookies en la que será necesario aceptar los términos y guardar las preferencias de navegación.
+
+Este proceso se ha realizado a través de la bibloteca **selenium** de Python, la cual generá un webdriver que nos permitirá clickar los diferentes botones que accionan los eventos requeridos a través de sentencias xpath. Así, una vez conocida el número de veces que es necesario cargar películas/series para obtener el número de elementos deseados, se iniciará el webdriver que nos permitirá en primer lugar clicar sobre la aceptación de terminos de navegación, para a continuación guardar las preferencias de navegación y por último iterar el número de veces necesario sobre la carga de elementos adicionales de la web. Cabe destacar que entre el accionamiento de eventos se ha dispuesto de suspensores temporales de actividad, con tal de facilitar la carga correcta de la página web, así como una navegación similar a la experiencia humana que no haga despertar alarmas que puedan generar el bloqueo de nuestra IP, evitando la extracción de información.
+
+Una vez realizada las cargas de elementos necesarias, se procederá a extraer las URLs de cada película/serie a través de un selector xpath, para a continuación almacenar en el archivo lista_urls.csv en el directorio spiders.
+
 ## Extracción Atributos de Películas/Series
+
+Una vez se dispone del archivo csv **lista_urls.csv** donde se almacenan las URLs de las películas/series cuya información se pretende extraer, este archivo se carga en el archivo que contiene la araña **scraperTopFA.py** en el cual se procederá a iterar sobre el conjunto de URLs para extraer a traves de selectores xpath y css los campos ya descritos y proceder así al almacenamiento de las instancias en formato csv en el directorio filmaffinity/Output Scraper csv.
 
 # Trabajo futuro
 
