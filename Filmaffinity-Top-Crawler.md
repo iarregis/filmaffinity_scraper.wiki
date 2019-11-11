@@ -60,8 +60,4 @@ A través de la siguiente se pretende agradecer a los responsables y personas qu
 
 # Licencia
 
-Released Under CC BY-NC-SA 4.0 License
-
-https://creativecommons.org/licenses/by-nc-sa/3.0/es/
-
-https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es
+Se ha decidido publicar el archivo **4500_TopFilmaffinity_11-11-2019.csv** bajo las condiciones de la **licencia CC BY-NC-SA 4.0**. En primer lugar cabe destacar que los datos presentes en el fichero no pertenecen a la persona que ha realizado la extracción sino a Filmaffinity – Movieaffinity, organización que ha realizado la recolección y publicación de los datos de los diferentes productos audiovisuales presentes en el ranking Top FA. Por ello, se prohíbe taxativamente el uso comercial de los datos extraídos de Filmaffinity, a la vez que se requiere reconocer de manera clara y adecuada la autoría de los mismos datos, así como reconocer cualquier tipo de modificación en caso de haber realizado alguna sobre los datos.
