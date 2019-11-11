@@ -8,7 +8,7 @@ Más allá de una primera funcionalidad como es el hecho de disponer de un archi
 
 # Dataset
 
-El dataset que se obtiene fruto del proceso de web scraping se guarda en la carpeta _filmaffinity/Output Scraper Csv_ con el siguiente formato de nombre **{número de peliculas/series scrapeadas}_ TopFilmaffinity _{fecha}-{hora}.csv**. De esta manera se pretende identificar el número de productos audiovisuales de los que dispone información cada fichero, así como la fecha y hora en la que se ha realizado el scrapeo. Esto se debe al hecho de que el programa desarrollado permite determinar el número de películas cuya información obtener, de manera que se puede disponer de diferentes ficheros csv con distinto número de películas/series.
+El dataset que se obtiene fruto del proceso de web scraping se guarda en la carpeta **_filmaffinity/Output Scraper Csv_** con el siguiente formato de nombre **{número de peliculas/series scrapeadas}_ TopFilmaffinity _{fecha}.csv**. De esta manera se pretende identificar el número de productos audiovisuales de los que dispone información cada fichero, así como la fecha y hora en la que se ha realizado el scrapeo. Esto se debe al hecho de que el programa desarrollado permite determinar el número de películas cuya información obtener, de manera que se puede disponer de diferentes ficheros csv con distinto número de películas/series.
 
 Por otro lado, cada instancia del dataset se caracteriza por los siguientes atributos:
 
